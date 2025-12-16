@@ -10,6 +10,10 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat)](LICENSE)
 
+![Project Dashboard](screenshots/project_dashboard.png)
+
+> 📸 [View all screenshots](SCREENSHOTS.md) • *Screenshots show development environment with mock data*
+
 ## Project Status
 
 | Metric | Status |
